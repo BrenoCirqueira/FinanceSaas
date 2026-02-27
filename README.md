@@ -2,12 +2,10 @@
 
 okay começe a fazer,  eu quero que vc construa um Sistema SaaS de Gerenciamento Financeiro Pessoal baseado em Caixinhas (Orçamentos Separados)
 
-📘 O que é a aplicação
 Esta é uma aplicação web construída em PHP 8 com arquitetura MVC e MySQL, cujo objetivo é permitir que o usuário organize sua vida financeira dividindo sua receita em caixinhas (suborçamentos), controle despesas, acompanhe o saldo de cada caixinha, gerencie o valor do VR (vale refeição) e visualize dashboards e relatórios mensais.
 É um sistema completo, organizado, simples de usar, visualmente direto, e com métricas financeiras importantes.
 A aplicação deve funcionar como um gerenciador financeiro pessoal, onde cada usuário do sistema tem seus próprios dados.
 
-🎯 Objetivo da aplicação
 O objetivo é permitir que o usuário:
 ✔ Cadastre sua renda mensal (salário, VR, extras).
 ✔ Divida sua receita em “caixinhas” (ex.: investimento, lazer, sobra).
@@ -95,7 +93,6 @@ Mostrar histórico completo.
 Calcular média diária útil de gastos.
 
 
-📊 6. Dashboard
 O dashboard deve exibir:
 Cards com números:
 
@@ -111,8 +108,6 @@ Pizza → distribuição das caixinhas.
 Linha → evolução dos gastos por mês.
 Barras → categorias mais gastas.
 
-
-📅 7. Relatório Mensal
 O sistema deve gerar relatórios mensais contendo:
 
 Total de receitas.
